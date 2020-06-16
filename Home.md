@@ -1,1 +1,1 @@
-Welcome to the emg_platform wiki!
+[Установка-ESP-IDF-для-процессора-Espressive-ESP32-под-Window](Установка ESP-IDF для процессора Espressive ESP32 под Windows)
