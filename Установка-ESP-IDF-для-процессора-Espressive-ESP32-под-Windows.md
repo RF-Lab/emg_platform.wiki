@@ -1,5 +1,5 @@
 # Установка ESP-IDF для процессора Espressive ESP32 под Windows
-Данная инструкция составлена на основе личного опыта и может не совпадать с оригинальной документацией.
+Данная инструкция составлена на основе личного опыта и может не совпадать с [оригинальной документацией](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html#get-started-get-esp-idf).
 
 ## Получение ESP-IDF
 1. Установите Python 3. Подходящие пакеты [Anaconda](https://www.anaconda.com/distribution/#download-section) или [ActivePython](https://www.activestate.com/products/python/downloads/).
