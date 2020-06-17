@@ -1,9 +1,9 @@
 # Установка ESP-IDF для процессора Espressive ESP32 под Windows
 Данная инструкция составлена на основе личного опыта и может не совпадать с оригинальной документацией.
 
-Получение ESP-IDF
-Установите пакет Anaconda
-Установите Git
+## Получение ESP-IDF
+1. Установите пакет Anaconda
+2. Установите [https://git-scm.com/downloads](Git)
 С помощью Git клонируйте ропозиторий:
 ```
 git clone --recursive https://github.com/espressif/esp-idf.git
