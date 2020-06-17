@@ -12,7 +12,7 @@ git clone --recursive https://github.com/espressif/esp-idf.git
 Обратите внимание: GitHub’s “Download zip file” не сработает корректно для ESP-IDF!!!
 
 Запустите Anaconda Prompt (первый раз придется запустить Anaconda Navigator и из него запустить Anaconda Prompt). Находясь в командной строке Anaconda, перейдите в папку `%Home%/ESP-IDF/`, где `%Home%/` - директория, в которую вы клонировали ESP-IDF. Последовательно запустите install.bat, export.bat. Установка ESP-IDF завершена.
-Установите драйвер USB->COM port. Подключите плату с процессором к любому порту USB. Запустите Anaconda Prompt. Проверьте правильность подключения с помощью команды mode.
+[Установите драйвер CP210x USB->COM port](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/establish-serial-connection.html). Подключите плату с процессором к любому порту USB. Запустите Anaconda Prompt. Проверьте правильность подключения с помощью команды mode.
 ```
 (base) C:\ESP\esp-idf\examples\wifi\getting_started\station>mode
 Состояние устройства COM3:
