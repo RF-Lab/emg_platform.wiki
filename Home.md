@@ -1,3 +1,3 @@
 Оглавление
 ***
-[[Установка ESP-IDF для процессора Espressive ESP32 под Windows]]
+[[ESP IDF for MCU Espressive ESP32 on Windows OS]]
