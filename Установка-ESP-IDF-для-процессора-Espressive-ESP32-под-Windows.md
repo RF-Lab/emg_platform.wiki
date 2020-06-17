@@ -3,7 +3,7 @@
 
 ## Получение ESP-IDF
 1. Установите пакет Anaconda
-2. Установите [https://git-scm.com/downloads](Git)
+2. Установите (https://git-scm.com/downloads)[Git]
 С помощью Git клонируйте ропозиторий:
 ```
 git clone --recursive https://github.com/espressif/esp-idf.git
